@@ -1,0 +1,39 @@
+"use client";
+import { BsGridFill } from "react-icons/bs";
+import { CgProfile } from "react-icons/cg";
+import { LuBellDot } from "react-icons/lu";
+
+export default function Topbar() {
+  return (
+    <nav className="bg-linear-to-br from-sky-300 via-sky-200 to-sky-200 h-80 py-10 px-6 flex justify-around flex-col gap-12">
+      <div className="flex justify-between items-center">
+        <button className="outline-gray-200 pointer border rounded-full p-2">
+          <BsGridFill className="h-5 w-5" />
+        </button>
+
+        <div className="flex flex-row justify-around items-center gap-4">
+          <button className="outline-gray-200 pointer border rounded-full p-2">
+            <LuBellDot className="h-5 w-5" />
+          </button>
+          <button>
+            <CgProfile className="h-12 w-12" />
+          </button>
+        </div>
+      </div>
+
+      <div className="flex flex-col justify-between h-[50%] grow">
+        <div>
+          <h1 className="text-3xl font-bold">Hello, Gary!</h1>
+          <p className="text-sm px-4">Some text related to progress here</p>
+        </div>
+
+        <div>
+          <div className="flex justify-between items-center">
+            <p className="text-sm text-gray-600">Progress</p>
+            <p className="text-lg font-semibold">80%</p>
+          </div>
+        </div>
+      </div>
+    </nav>
+  );
+}

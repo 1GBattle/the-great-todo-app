@@ -30,14 +30,9 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-<<<<<<< HEAD
-# env files (can opt-in for committing if needed)
-.env*
-=======
 # local env files
 .env*.local
 .env
->>>>>>> 501186832464205491f5033f6e025ee2b6418d9f
 
 # vercel
 .vercel
