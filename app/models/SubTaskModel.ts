@@ -1,5 +1,6 @@
 interface SubTask {
   title: string;
-  description: string;
-  isCompleted: boolean;
+  description?: string;
+  completed: boolean;
+  id: string;
 }
