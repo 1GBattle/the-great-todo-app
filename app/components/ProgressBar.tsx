@@ -1,14 +1,22 @@
 type ProgressBarProps = {
   progressValue: number;
+  showTitle: boolean;
 };
 
-export default function ProgressBar({ progressValue }: ProgressBarProps) {
+export default function ProgressBar({
+  progressValue,
+  showTitle,
+}: ProgressBarProps) {
   const progress = Math.min(100, Math.max(0, progressValue));
 
   return (
     <div>
       <div className="flex justify-between">
-        <p className="text-gray-500 text-sm">Progress</p>
+        {showTitle ? (
+          <p className="text-gray-500 text-sm">Progress</p>
+        ) : (
+          <div></div>
+        )}
         <p className="font-bold text-lg">{progress}%</p>
       </div>
       <div

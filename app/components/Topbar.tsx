@@ -6,7 +6,7 @@ import ProgressBar from "./ProgressBar";
 
 export default function Topbar() {
   return (
-    <nav className="bg-linear-to-br from-sky-200 via-sky-100 to-sky-200 h-80 py-10 px-6 flex justify-around flex-col gap-12">
+    <nav className="bg-linear-to-br from-sky-200 via-sky-100 to-sky-200 h-80 py-10 px-6 flex justify-around flex-col gap-12 rounded-2xl -mt-2">
       <div className="flex justify-between items-center">
         <button className="outline-gray-200 pointer border rounded-full p-2 shadow-lg">
           <BsGridFill className="h-5 w-5" />
@@ -25,11 +25,11 @@ export default function Topbar() {
       <div className="flex flex-col justify-between h-[60%]">
         <div>
           <h1 className="text-3xl font-bold">Hello, Gary!</h1>
-          <p className="text-sm px-4">Some text related to progress here</p>
+          <p className="text-md px-4">Some text related to progress here</p>
         </div>
 
         <div>
-          <ProgressBar progressValue={90} />
+          <ProgressBar progressValue={90} showTitle={true} />
         </div>
       </div>
     </nav>
