@@ -11,7 +11,7 @@ export default function CardCarousel({ children }: Props) {
     className: "center",
     infinite: false,
     centerPadding: "20px",
-    slidesToShow: 1.15,
+    slidesToShow: 1.19,
     swipeToSlide: true,
     afterChange: function (index: number) {
       console.log(

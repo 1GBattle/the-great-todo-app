@@ -29,7 +29,11 @@ export default function Topbar() {
         </div>
 
         <div>
-          <ProgressBar progressValue={90} showTitle={true} />
+          <ProgressBar
+            progressValue={90}
+            showAllTodoCounter={true}
+            numOfTodos={4}
+          />
         </div>
       </div>
     </nav>

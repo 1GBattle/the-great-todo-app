@@ -1,21 +1,27 @@
 type ProgressBarProps = {
   progressValue: number;
-  showTitle: boolean;
+  numOfTasks?: number;
+  numOfTodos?: number;
+  showAllTodoCounter: boolean;
 };
 
 export default function ProgressBar({
   progressValue,
-  showTitle,
+  numOfTasks,
+  numOfTodos,
+  showAllTodoCounter,
 }: ProgressBarProps) {
   const progress = Math.min(100, Math.max(0, progressValue));
 
   return (
     <div>
-      <div className="flex justify-between">
-        {showTitle ? (
-          <p className="text-gray-500 text-sm">Progress</p>
+      <div className="flex justify-between items-center">
+        {showAllTodoCounter ? (
+          <p className="text-black font-semibold text-lg">
+            {numOfTodos} active todos
+          </p>
         ) : (
-          <div></div>
+          <p className="text-white text-md ml-2">{numOfTasks} tasks</p>
         )}
         <p className="font-bold text-lg">{progress}%</p>
       </div>
