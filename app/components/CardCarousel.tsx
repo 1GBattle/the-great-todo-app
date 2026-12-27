@@ -1,17 +1,18 @@
 "use client";
-import React, { ReactNode, Component } from "react";
+import { ReactNode } from "react";
 import Slider from "react-slick";
 
 interface Props {
   children: ReactNode;
+  slidesToShow?: number;
 }
 
-export default function CardCarousel({ children }: Props) {
+export default function CardCarousel({ children, slidesToShow = 1.19 }: Props) {
   const settings = {
     className: "center",
     infinite: false,
     centerPadding: "20px",
-    slidesToShow: 1.19,
+    slidesToShow: slidesToShow,
     swipeToSlide: true,
     afterChange: function (index: number) {
       console.log(

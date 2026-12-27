@@ -25,12 +25,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">
-        <div>
+      <body className="h-full">
+        <div className="h-[40%]">
           <Topbar />
         </div>
 
-        {children}
+        <div className="h-[60%]">{children}</div>
 
         <div className="fixed bottom-0 w-full">
           <BottomNav />
