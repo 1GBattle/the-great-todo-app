@@ -1,6 +1,7 @@
 import CardCarousel from "./components/CardCarousel";
 import LargeTodoCardList from "./components/LargeTodoCardList";
 import TodoListComp from "./components/TodoListsComp";
+import Topbar from "./components/Topbar";
 
 export default function Home() {
   const todos: TodoModel[] = [
@@ -63,8 +64,12 @@ export default function Home() {
     },
   ];
   return (
-    <div className="p-2 h-1/2">
-      <div className="h-[85%]">
+    <div className="h-1/2">
+      <div className="h-full">
+        <Topbar />
+      </div>
+
+      <div className="h-[85%] p-2">
         <h2 className="text-xl text-gray-600 mb-4 font-semibold">
           In progress
         </h2>
@@ -73,14 +78,8 @@ export default function Home() {
           <LargeTodoCardList todos={todos} />
         </CardCarousel>
       </div>
-      {/* 
-      <div className="py-2 mt-8 h-1/6">
-        <div className="h-full">
-          <h2 className="text-xl center font-semibold text-gray-600">Goals</h2>
-        </div>
-      </div> */}
 
-      <div className="h-[60%]">
+      <div className="h-[60%] p-2">
         <h2 className="text-xl center font-semibold text-gray-600 mb-4">
           Lists
         </h2>

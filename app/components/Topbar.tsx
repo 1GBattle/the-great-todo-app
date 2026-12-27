@@ -23,12 +23,12 @@ export default function Topbar() {
       </div>
 
       <div className="flex flex-col justify-between h-[60%]">
-        <div>
+        <div className="-mt-2">
           <h1 className="text-3xl font-bold">Hello, Gary!</h1>
           <p className="text-md px-4">Some text related to progress here</p>
         </div>
 
-        <div>
+        <div className="mt-4">
           <ProgressBar
             progressValue={90}
             showAllTodoCounter={true}

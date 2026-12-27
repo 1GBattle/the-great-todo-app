@@ -21,17 +21,17 @@ export default async function TodoListCard({ listInfo }: Props) {
 
   return (
     <div
-      className={`${randomBgColor} h-44 rounded-lg shadow-md text-white p-2 mr-6 flex flex-col justify-between`}
+      className={`${randomBgColor} h-48 rounded-lg shadow-md text-white p-2 mr-6 flex flex-col justify-between`}
     >
       <h2 className="text-xl font-bold mb-2">{listInfo.listName}</h2>
 
       <div>
-        <p className="text-sm">{listInfo.numOfTodos} total tasks</p>
-        <p className="text-sm">
+        <p className="text-md">{listInfo.numOfTodos} total tasks</p>
+        <p className="text-md">
           {listInfo.numOfTodos - listInfo.numOfCompletedTodos} remaining
         </p>
 
-        <p className="text-sm">Time remaining goes here</p>
+        <p className="text-md">Time remaining goes here</p>
       </div>
 
       <ProgressBar
