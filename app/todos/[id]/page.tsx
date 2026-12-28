@@ -12,7 +12,9 @@ export default function TodoPage() {
           <h4 className="font-semibold">Time</h4>
         </div>
       </div>
-      <SubTaskList />
+      <div className="h-[70%] overflow-scroll">
+        <SubTaskList />
+      </div>
     </div>
   );
 }
